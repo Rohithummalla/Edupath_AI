@@ -1,0 +1,81 @@
+course_id,course_name,education_level,stream,duration,estimated_fee,suggested_min_marks,career_options,interest_tags,state,source_url,last_verified_at
+C001,Intermediate MPC,After 10th,Science,2 years,30000,35,Engineering;Science;IT,maths;physics;technology,Telangana,https://scert.telangana.gov.in,05-11-2026
+C002,Intermediate BiPC,After 10th,Science,2 years,30000,35,Medicine;Biology;Pharmacy,biology;medical;healthcare,Telangana,https://scert.telangana.gov.in,05-11-2026
+C003,Intermediate CEC,After 10th,Commerce,2 years,30000,35,Accounting;Business;Commerce,commerce;business;finance,Telangana,https://scert.telangana.gov.in,05-11-2026
+C004,Intermediate MEC,After 10th,Commerce,2 years,30000,35,Economics;Business;Finance,maths;commerce;economics,Telangana,https://scert.telangana.gov.in,05-11-2026
+C005,Intermediate HEC,After 10th,Arts,2 years,30000,35,History;Politics;Social Sciences,history;politics;arts,Telangana,https://scert.telangana.gov.in,05-11-2026
+C006,Intermediate Vocational Agriculture,After 10th,Vocational,2 years,30000,35,Agriculture;Farm Management,agriculture;plants;farming,Telangana,https://scert.telangana.gov.in,05-11-2026
+C007,Intermediate Vocational Computer Science,After 10th,Vocational,2 years,30000,35,IT;Software;Computer Applications,computers;programming;technology,Telangana,https://scert.telangana.gov.in,05-11-2026
+C008,Intermediate Vocational Accounting and Taxation,After 10th,Vocational,2 years,30000,35,Accounts Assistant;Tax Assistant,accounting;finance;commerce,Telangana,https://scert.telangana.gov.in,05-11-2026
+C009,Intermediate Vocational Automobile Engineering,After 10th,Vocational,2 years,30000,35,Automobile Technician;Service Technician,cars;mechanical;engineering,Telangana,https://scert.telangana.gov.in,05-11-2026
+C010,Intermediate Vocational Electrical Technology,After 10th,Vocational,2 years,30000,35,Electrical Technician;Electrician,electrical;engineering;technology,Telangana,https://scert.telangana.gov.in,05-11-2026
+C011,Diploma in Computer Engineering,After 10th,Engineering,3 years,90000,35,Software Developer;Computer Technician,computers;coding;engineering,Telangana,https://sbtet.telangana.gov.in,05-11-2026
+C012,Diploma in Civil Engineering,After 10th,Engineering,3 years,90000,35,Civil Engineer;Site Supervisor,construction;design;engineering,Telangana,https://sbtet.telangana.gov.in,05-11-2026
+C013,Diploma in Mechanical Engineering,After 10th,Engineering,3 years,90000,35,Mechanical Technician;Engineer,machines;mechanical;engineering,Telangana,https://sbtet.telangana.gov.in,05-11-2026
+C014,Diploma in Electrical Engineering,After 10th,Engineering,3 years,90000,35,Electrical Engineer;Technician,electricity;engineering;machines,Telangana,https://sbtet.telangana.gov.in,05-11-2026
+C015,Diploma in Electronics and Communication,After 10th,Engineering,3 years,90000,35,Electronics Technician;Communication Engineer,electronics;communication;technology,Telangana,https://sbtet.telangana.gov.in,05-11-2026
+C016,Diploma in Automobile Engineering,After 10th,Engineering,3 years,90000,35,Automobile Engineer;Vehicle Technician,vehicles;mechanical;engineering,Andhra Pradesh,https://govtpolyvijayawada.ac.in/academics,05-11-2026
+C017,Diploma in Agriculture,After 10th,Agriculture,2 years,60000,35,Agriculture Officer;Farm Supervisor,agriculture;farming;plants,India,,05-11-2026
+C018,ITI Electrician,After 10th,ITI,2 years,30000,35,Electrician;Electrical Technician,electricity;repair;engineering,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C019,ITI Fitter,After 10th,ITI,2 years,30000,35,Fitter;Maintenance Technician,machines;mechanical;repair,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C020,ITI COPA,After 10th,ITI,1 year,25000,35,Computer Operator;IT Assistant,computers;office;technology,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C021,ITI Welder,After 10th,ITI,1 year,25000,35,Welder;Fabrication Technician,welding;metal;manufacturing,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C022,ITI Draughtsman Civil,After 10th,ITI,2 years,30000,35,CAD Technician;Draftsman,construction;design;drawing,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C023,ITI Mechanic Motor Vehicle,After 10th,ITI,2 years,30000,35,Automobile Technician;Mechanic,cars;vehicles;repair,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C024,ITI Electronics Mechanic,After 10th,ITI,2 years,30000,35,Electronics Technician;Repair Technician,electronics;circuits;repair,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C025,ITI Fashion Design and Technology,After 10th,ITI,1 year,25000,35,Fashion Designer;Garment Technician,fashion;design;clothing,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C026,ITI Drone Technician,After 10th,ITI,6 months,20000,35,Drone Technician;Field Technician,drones;technology;electronics,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C027,ITI Solar Technician,After 10th,ITI,1 year,25000,35,Solar Technician;Renewable Energy Technician,solar;electricity;environment,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C028,ITI Refrigeration and AC Technician,After 10th,ITI,2 years,30000,35,AC Technician;Refrigeration Technician,repair;cooling;mechanical,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C029,ITI Health Sanitary Inspector,After 10th,ITI,1 year,25000,35,Health Inspector;Sanitation Supervisor,health;public-service;sanitation,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C030,ITI Smartphone Technician,After 10th,ITI,6 months,20000,35,Mobile Repair Technician;App Tester,mobiles;electronics;repair,Telangana,https://iti.telangana.gov.in/list-of-trades,05-11-2026
+C031,BTech Computer Science,After Intermediate,Engineering,MPC 4 years,500000,45,Software Engineer;Data Analyst;Developer,computers;coding;technology,India,,05-11-2026
+C032,BTech Artificial Intelligence and Machine Learning,After Intermediate,Engineering,MPC 4 years,500000,45,AI Engineer;Machine Learning Engineer,AI;coding;maths,India,,05-11-2026
+C033,BTech Data Science,After Intermediate,Engineering,MPC 4 years,500000,45,Data Analyst;Data Scientist,data;maths;programming,India,,05-11-2026
+C034,BTech Information Technology,After Intermediate,Engineering,MPC 4 years,500000,45,IT Engineer;Software Developer,computers;IT;coding,India,,05-11-2026
+C035,BTech Electronics and Communication,After Intermediate,Engineering,MPC 4 years,450000,45,Electronics Engineer;Communication Engineer,electronics;circuits;technology,India,,05-11-2026
+C036,BTech Electrical and Electronics,After Intermediate,Engineering,MPC 4 years,400000,45,Electrical Engineer;Power Engineer,electricity;engineering;energy,India,,05-11-2026
+C037,BTech Mechanical Engineering,After Intermediate,Engineering,MPC 4 years,400000,45,Mechanical Engineer;Design Engineer,machines;design;engineering,India,,05-11-2026
+C038,BTech Civil Engineering,After Intermediate,Engineering,MPC 4 years,400000,45,Civil Engineer;Construction Engineer,construction;design;engineering,India,,05-11-2026
+C039,BTech Biotechnology,After Intermediate,Engineering,BiPC or MPC 4 years,500000,45,Biotechnologist;Research Assistant,biology;technology;research,India,,05-11-2026
+C040,MBBS,After Intermediate,Medical,BiPC 5.5 years,6000000,50,Doctor;Medical Officer,biology;medicine;healthcare,India,https://neet.nta.nic.in,05-11-2026
+C041,BDS,After Intermediate,Medical,BiPC 5 years,1500000,50,Dentist;Dental Surgeon,biology;dentistry;healthcare,India,https://neet.nta.nic.in,05-11-2026
+C042,BPharmacy,After Intermediate,Pharmacy,BiPC or MPC 4 years,300000,45,Pharmacist;Drug Research Assistant,medicine;chemistry;healthcare,India,,05-11-2026
+C043,BSc Nursing,After Intermediate,Nursing,BiPC 4 years,300000,45,Nurse;Clinical Nurse,healthcare;biology;patient-care,India,,05-11-2026
+C044,BSc Agriculture,After Intermediate,Agriculture,BiPC or MPC 4 years,300000,45,Agriculture Officer;Agronomist,agriculture;biology;farming,India,,05-11-2026
+C045,BSc Computer Science,After Intermediate,Science,MPC or any eligible stream 3 years,150000,40,Software Developer;IT Support,computers;programming;technology,India,,05-11-2026
+C046,BSc Mathematics,After Intermediate,Science,MPC 3 years,120000,40,Mathematician;Data Analyst,maths;statistics;research,India,,05-11-2026
+C047,BSc Physics,After Intermediate,Science,MPC 3 years,120000,40,Physicist;Lab Technician,physics;science;research,India,,05-11-2026
+C048,BSc Chemistry,After Intermediate,Science,MPC or BiPC 3 years,120000,40,Chemist;Lab Analyst,chemistry;science;laboratory,India,,05-11-2026
+C049,BSc Biotechnology,After Intermediate,Science,BiPC 3 years,180000,45,Biotechnologist;Lab Researcher,biology;research;technology,India,,05-11-2026
+C050,BSc Microbiology,After Intermediate,Science,BiPC 3 years,180000,45,Microbiologist;Lab Technician,microbiology;biology;healthcare,India,,05-11-2026
+C051,BSc Zoology,After Intermediate,Science,BiPC 3 years,120000,40,Zoologist;Research Assistant,animals;biology;research,India,,05-11-2026
+C052,BSc Botany,After Intermediate,Science,BiPC 3 years,120000,40,Botanist;Agriculture Researcher,plants;biology;agriculture,India,,05-11-2026
+C053,BCom,After Intermediate,Commerce,CEC or MEC 3 years,120000,40,Accountant;Banking Associate,accounting;commerce;finance,India,,05-11-2026
+C054,BCom Computers,After Intermediate,Commerce,CEC or MEC 3 years,150000,40,Accountant;IT Support;Business Analyst,commerce;computers;business,India,,05-11-2026
+C055,BBA,After Intermediate,Management,Any eligible stream 3 years,250000,45,Business Manager;Marketing Executive,business;management;leadership,India,,05-11-2026
+C056,Bachelor of Business Management,After Intermediate,Management,Any eligible stream 3 years,250000,45,Business Manager;HR Executive,management;business;leadership,India,,05-11-2026
+C057,BA Economics,After Intermediate,Arts,HEC or eligible stream 3 years,100000,40,Economist;Policy Assistant,economics;politics;finance,India,,05-11-2026
+C058,BA Political Science,After Intermediate,Arts,HEC or eligible stream 3 years,100000,40,Political Analyst;Civil Services Aspirant,politics;government;social-science,India,,05-11-2026
+C059,BA History,After Intermediate,Arts,HEC or eligible stream 3 years,100000,40,Historian;Teacher,history;culture;research,India,,05-11-2026
+C060,BA Psychology,After Intermediate,Arts,Eligible stream 3 years,150000,45,Psychology Assistant;HR Associate,psychology;people;mental-health,India,,05-11-2026
+C061,BA Journalism and Mass Communication,After Intermediate,Arts,Any eligible stream 3 years,200000,45,Journalist;Content Writer;Media Executive,media;writing;communication,India,,05-11-2026
+C062,Bachelor of Design,After Intermediate,Design,Any eligible stream 4 years,600000,45,Designer;Creative Professional,design;art;creativity,India,,05-11-2026
+C063,Bachelor of Fine Arts,After Intermediate,Arts,Any eligible stream 3-4 years,250000,40,Artist;Illustrator,art;drawing;creativity,India,,05-11-2026
+C064,Bachelor of Hotel Management,After Intermediate,Hospitality,Any eligible stream 3-4 years,400000,45,Hotel Manager;Chef,hospitality;food;management,India,,05-11-2026
+C065,Bachelor of Computer Applications,After Intermediate,IT,Any eligible stream subject to college rules 3 years,250000,40,Software Developer;IT Support,computers;coding;technology,India,,05-11-2026
+C066,Bachelor of Social Work,After Intermediate,Social Sciences,Any eligible stream 3 years,100000,40,Social Worker;Community Coordinator,social-service;community;people,India,,05-11-2026
+C067,Chartered Accountancy Foundation,After Intermediate,Professional,Variable (eligibility: Commerce or eligible stream),100000,40,Chartered Accountant;Auditor,accounting;finance;taxation,India,https://www.icai.org,05-11-2026
+C068,Company Secretary,After Intermediate,Professional,Variable (eligibility: eligible stream),80000,40,Company Secretary;Compliance Officer,law;business;compliance,India,https://www.icsi.edu,05-11-2026
+C069,Cost and Management Accountancy,After Intermediate,Professional,Variable (eligibility: eligible stream),100000,40,Cost Accountant;Financial Analyst,accounting;finance;business,India,https://icmai.in,05-11-2026
+C070,Integrated Law BA LLB,After Intermediate,Law,Any eligible stream 5 years,500000,45,Lawyer;Legal Advisor,law;politics;justice,India,,05-11-2026
+C071,Integrated Law BBA LLB,After Intermediate,Law,Any eligible stream 5 years,600000,45,Lawyer;Corporate Legal Advisor,law;business;management,India,,05-11-2026
+C072,Bachelor of Architecture,After Intermediate,Architecture,MPC 5 years,800000,50,Architect;Urban Designer,design;buildings;maths,India,https://www.nata.in,05-11-2026
+C073,Bachelor of Pharmacy,After Intermediate,Pharmacy,BiPC or MPC subject to admission rules 4 years,300000,45,Pharmacist;Pharmaceutical Researcher,pharmacy;chemistry;healthcare,India,,05-11-2026
+C074,Bachelor of Physiotherapy,After Intermediate,Healthcare,BiPC 4.5 years,400000,45,Physiotherapist;Rehabilitation Specialist,healthcare;fitness;biology,India,,05-11-2026
+C075,Bachelor of Medical Laboratory Technology,After Intermediate,Healthcare,BiPC 3-4 years,250000,45,Medical Lab Technologist;Lab Analyst,healthcare;biology;laboratory,India,,05-11-2026
+C076,Bachelor of Radiology and Imaging Technology,After Intermediate,Healthcare,BiPC 3-4 years,300000,45,Radiology Technician;Imaging Technologist,healthcare;medical-imaging;biology,India,,05-11-2026
+C077,Bachelor of Optometry,After Intermediate,Healthcare,BiPC 3-4 years,300000,45,Optometrist;Vision Care Specialist,eyes;healthcare;biology,India,,05-11-2026
+C078,Bachelor of Veterinary Science,After Intermediate,Veterinary,BiPC 5-5.5 years,500000,50,Veterinarian;Animal Health Officer,animals;biology;healthcare,India,,05-11-2026
+C079,BSc Forensic Science,After Intermediate,Science,BiPC or MPC 3 years,250000,45,Forensic Scientist;Lab Analyst,science;investigation;laboratory,India,,05-11-2026
+C080,BSc Statistics,After Intermediate,Science,MPC 3 years,150000,40,Statistician;Data Analyst,statistics;maths;data,India,,05-11-2026

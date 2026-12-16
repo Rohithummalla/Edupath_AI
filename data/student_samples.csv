@@ -1,0 +1,151 @@
+student_id,education_level,stream,marks,interest,budget,state,label
+S001,After 10th,Any,82,Technology,60000,Telangana,Intermediate MPC
+S002,After 10th,Any,68,Healthcare,40000,Either,Intermediate BiPC
+S003,After 10th,Any,59,Hands-on work,30000,Andhra Pradesh,ITI Electrician
+S004,After 10th,Any,91,Engineering,100000,Telangana,Polytechnic Computer Engineering
+S005,After 10th,Any,75,Technology,80000,Andhra Pradesh,Polytechnic Electrical Engineering
+S006,After 10th,Any,64,Mechanical work,35000,Telangana,ITI Fitter
+S007,After 10th,Any,88,Science,70000,Either,Intermediate MPC
+S008,After 10th,Any,72,Business,45000,Telangana,Intermediate CEC
+S009,After 10th,Any,55,Hands-on work,25000,Andhra Pradesh,ITI Welder
+S010,After 10th,Any,79,Healthcare,50000,Either,Intermediate BiPC
+S011,After Intermediate,MPC,91,Technology,150000,Telangana,BTech Computer Science
+S012,After Intermediate,BiPC,78,Healthcare,100000,Either,BSc Nursing
+S013,After Intermediate,CEC,72,Business,80000,Andhra Pradesh,BBA
+S014,After Intermediate,BiPC,70,Agriculture,90000,Telangana,BSc Agriculture
+S015,After Intermediate,HEC,65,Arts,50000,Either,BA
+S016,After Intermediate,MPC,76,Technology,100000,Either,BCA
+S017,After Intermediate,CEC,80,Government jobs,60000,Telangana,BCom
+S018,After Intermediate,MPC,95,Technology,200000,Andhra Pradesh,BTech Artificial Intelligence
+S019,After Intermediate,BiPC,85,Healthcare,150000,Telangana,MBBS
+S020,After Intermediate,MEC,73,Finance,75000,Either,BCom
+S021,After Intermediate,MPC,67,Engineering,80000,Telangana,BTech Civil Engineering
+S022,After Intermediate,BiPC,89,Research,90000,Andhra Pradesh,BSc Biotechnology
+S023,After Intermediate,CEC,82,Business,100000,Telangana,BBA
+S024,After Intermediate,HEC,77,Government jobs,50000,Andhra Pradesh,BA Political Science
+S025,After Intermediate,MPC,84,Technology,120000,Either,BTech Data Science
+S026,After Intermediate,BiPC,75,Healthcare,85000,Telangana,BPharmacy
+S027,After Intermediate,MPC,69,Technology,60000,Andhra Pradesh,BSc Computer Science
+S028,After Intermediate,CEC,88,Finance,90000,Telangana,CA Foundation
+S029,After Intermediate,HEC,71,Arts,40000,Either,BA Journalism
+S030,After Intermediate,BiPC,81,Agriculture,100000,Andhra Pradesh,BSc Agriculture
+S031,After 10th,Any,86,Technology,90000,Telangana,Polytechnic Computer Engineering
+S032,After 10th,Any,73,Healthcare,50000,Andhra Pradesh,Intermediate BiPC
+S033,After 10th,Any,62,Mechanical work,35000,Either,ITI Fitter
+S034,After 10th,Any,90,Engineering,120000,Telangana,Polytechnic Civil Engineering
+S035,After 10th,Any,77,Business,60000,Andhra Pradesh,Intermediate CEC
+S036,After 10th,Any,69,Electrical work,40000,Telangana,ITI Electrician
+S037,After 10th,Any,81,Science,70000,Either,Intermediate MPC
+S038,After 10th,Any,58,Hands-on work,30000,Andhra Pradesh,ITI Welder
+S039,After 10th,Any,84,Technology,95000,Telangana,Polytechnic Electronics Engineering
+S040,After 10th,Any,71,Commerce,45000,Either,Intermediate MEC
+S041,After Intermediate,MPC,88,Technology,140000,Telangana,BTech Computer Science
+S042,After Intermediate,BiPC,82,Healthcare,110000,Andhra Pradesh,BSc Nursing
+S043,After Intermediate,CEC,75,Business,85000,Telangana,BBA
+S044,After Intermediate,MPC,93,Artificial Intelligence,200000,Either,BTech Artificial Intelligence
+S045,After Intermediate,BiPC,79,Agriculture,95000,Andhra Pradesh,BSc Agriculture
+S046,After Intermediate,HEC,68,Government jobs,50000,Telangana,BA Political Science
+S047,After Intermediate,MEC,85,Finance,90000,Either,BCom
+S048,After Intermediate,MPC,77,Technology,100000,Andhra Pradesh,BCA
+S049,After Intermediate,BiPC,90,Healthcare,180000,Telangana,MBBS
+S050,After Intermediate,CEC,83,Business,120000,Andhra Pradesh,BBA
+S051,After Intermediate,MPC,72,Engineering,85000,Telangana,BTech Mechanical Engineering
+S052,After Intermediate,BiPC,86,Research,100000,Either,BSc Biotechnology
+S053,After Intermediate,HEC,74,Arts,55000,Andhra Pradesh,BA Journalism
+S054,After Intermediate,MPC,96,Data Science,220000,Telangana,BTech Data Science
+S055,After Intermediate,CEC,79,Accounting,70000,Either,BCom
+S056,After Intermediate,BiPC,73,Healthcare,80000,Andhra Pradesh,BPharmacy
+S057,After Intermediate,MPC,89,Technology,130000,Telangana,BTech Information Technology
+S058,After Intermediate,HEC,80,Teaching,60000,Either,BA English
+S059,After Intermediate,MEC,87,Finance,100000,Andhra Pradesh,CA Foundation
+S060,After Intermediate,BiPC,78,Healthcare,90000,Telangana,BSc Nursing
+S061,After 10th,Any,83,Technology,75000,Telangana,Intermediate MPC
+S062,After 10th,Any,71,Healthcare,50000,Andhra Pradesh,Intermediate BiPC
+S063,After 10th,Any,64,Commerce,40000,Telangana,Intermediate CEC
+S064,After 10th,Any,89,Engineering,100000,Either,Polytechnic Computer Engineering
+S065,After 10th,Any,76,Mechanical work,35000,Andhra Pradesh,ITI Fitter
+S066,After 10th,Any,58,Hands-on work,30000,Telangana,ITI Welder
+S067,After 10th,Any,92,Science,80000,Either,Intermediate MPC
+S068,After 10th,Any,73,Business,45000,Andhra Pradesh,Intermediate MEC
+S069,After 10th,Any,81,Electrical work,40000,Telangana,ITI Electrician
+S070,After 10th,Any,67,Technology,60000,Either,Polytechnic Electronics Engineering
+S071,After Intermediate,MPC,94,Technology,180000,Telangana,BTech Computer Science
+S072,After Intermediate,BiPC,87,Healthcare,120000,Andhra Pradesh,BSc Nursing
+S073,After Intermediate,CEC,79,Business,90000,Telangana,BBA
+S074,After Intermediate,MPC,85,Artificial Intelligence,160000,Either,BTech Artificial Intelligence
+S075,After Intermediate,BiPC,76,Agriculture,100000,Andhra Pradesh,BSc Agriculture
+S076,After Intermediate,HEC,69,Government jobs,55000,Telangana,BA Political Science
+S077,After Intermediate,MEC,88,Finance,95000,Either,BCom
+S078,After Intermediate,MPC,82,Technology,110000,Andhra Pradesh,BCA
+S079,After Intermediate,BiPC,91,Healthcare,200000,Telangana,MBBS
+S080,After Intermediate,CEC,84,Business,125000,Andhra Pradesh,BBA
+S081,After Intermediate,MPC,74,Engineering,90000,Telangana,BTech Mechanical Engineering
+S082,After Intermediate,BiPC,89,Research,105000,Either,BSc Biotechnology
+S083,After Intermediate,HEC,72,Arts,60000,Andhra Pradesh,BA Journalism
+S084,After Intermediate,MPC,97,Data Science,250000,Telangana,BTech Data Science
+S085,After Intermediate,CEC,81,Accounting,80000,Either,BCom
+S086,After Intermediate,BiPC,78,Healthcare,85000,Andhra Pradesh,BPharmacy
+S087,After Intermediate,MPC,90,Technology,140000,Telangana,BTech Information Technology
+S088,After Intermediate,HEC,83,Teaching,65000,Either,BA English
+S089,After Intermediate,MEC,86,Finance,110000,Andhra Pradesh,CA Foundation
+S090,After Intermediate,BiPC,80,Healthcare,95000,Telangana,BSc Nursing
+S091,After 10th,Any,85,Technology,80000,Telangana,Intermediate MPC
+S092,After 10th,Any,72,Healthcare,45000,Andhra Pradesh,Intermediate BiPC
+S093,After 10th,Any,63,Business,35000,Telangana,Intermediate CEC
+S094,After 10th,Any,91,Engineering,120000,Either,Polytechnic Computer Engineering
+S095,After 10th,Any,77,Mechanical work,40000,Andhra Pradesh,ITI Fitter
+S096,After 10th,Any,59,Hands-on work,30000,Telangana,ITI Welder
+S097,After 10th,Any,88,Science,75000,Either,Intermediate MPC
+S098,After 10th,Any,74,Finance,50000,Andhra Pradesh,Intermediate MEC
+S099,After 10th,Any,82,Electrical work,45000,Telangana,ITI Electrician
+S100,After 10th,Any,68,Technology,65000,Either,Polytechnic Electronics Engineering
+S101,After Intermediate,MPC,93,Technology,170000,Telangana,BTech Computer Science
+S102,After Intermediate,BiPC,84,Healthcare,110000,Andhra Pradesh,BSc Nursing
+S103,After Intermediate,CEC,78,Business,85000,Telangana,BBA
+S104,After Intermediate,MPC,89,Artificial Intelligence,180000,Either,BTech Artificial Intelligence
+S105,After Intermediate,BiPC,75,Agriculture,95000,Andhra Pradesh,BSc Agriculture
+S106,After Intermediate,HEC,66,Government jobs,50000,Telangana,BA Political Science
+S107,After Intermediate,MEC,87,Finance,100000,Either,BCom
+S108,After Intermediate,MPC,81,Technology,105000,Andhra Pradesh,BCA
+S109,After Intermediate,BiPC,90,Healthcare,190000,Telangana,MBBS
+S110,After Intermediate,CEC,83,Business,120000,Andhra Pradesh,BBA
+S111,After Intermediate,MPC,73,Engineering,85000,Telangana,BTech Mechanical Engineering
+S112,After Intermediate,BiPC,88,Research,100000,Either,BSc Biotechnology
+S113,After Intermediate,HEC,71,Arts,55000,Andhra Pradesh,BA Journalism
+S114,After Intermediate,MPC,96,Data Science,230000,Telangana,BTech Data Science
+S115,After Intermediate,CEC,80,Accounting,75000,Either,BCom
+S116,After Intermediate,BiPC,77,Healthcare,90000,Andhra Pradesh,BPharmacy
+S117,After Intermediate,MPC,91,Technology,135000,Telangana,BTech Information Technology
+S118,After Intermediate,HEC,82,Teaching,65000,Either,BA English
+S119,After Intermediate,MEC,85,Finance,105000,Andhra Pradesh,CA Foundation
+S120,After Intermediate,BiPC,79,Healthcare,95000,Telangana,BSc Nursing
+S121,After 10th,Any,87,Technology,90000,Telangana,Intermediate MPC
+S122,After 10th,Any,69,Healthcare,42000,Andhra Pradesh,Intermediate BiPC
+S123,After 10th,Any,61,Commerce,38000,Either,Intermediate CEC
+S124,After 10th,Any,94,Engineering,130000,Telangana,Polytechnic Computer Engineering
+S125,After 10th,Any,78,Mechanical work,45000,Andhra Pradesh,ITI Fitter
+S126,After 10th,Any,56,Hands-on work,28000,Telangana,ITI Welder
+S127,After 10th,Any,89,Science,80000,Either,Intermediate MPC
+S128,After 10th,Any,75,Business,48000,Andhra Pradesh,Intermediate MEC
+S129,After 10th,Any,83,Electrical work,42000,Telangana,ITI Electrician
+S130,After 10th,Any,70,Technology,70000,Either,Polytechnic Electronics Engineering
+S131,After Intermediate,MPC,95,Technology,200000,Telangana,BTech Computer Science
+S132,After Intermediate,BiPC,86,Healthcare,125000,Andhra Pradesh,BSc Nursing
+S133,After Intermediate,CEC,77,Business,90000,Telangana,BBA
+S134,After Intermediate,MPC,92,Artificial Intelligence,190000,Either,BTech Artificial Intelligence
+S135,After Intermediate,BiPC,74,Agriculture,100000,Andhra Pradesh,BSc Agriculture
+S136,After Intermediate,HEC,68,Government jobs,52000,Telangana,BA Political Science
+S137,After Intermediate,MEC,89,Finance,110000,Either,BCom
+S138,After Intermediate,MPC,80,Technology,115000,Andhra Pradesh,BCA
+S139,After Intermediate,BiPC,93,Healthcare,210000,Telangana,MBBS
+S140,After Intermediate,CEC,85,Business,130000,Andhra Pradesh,BBA
+S141,After Intermediate,MPC,76,Engineering,95000,Telangana,BTech Mechanical Engineering
+S142,After Intermediate,BiPC,87,Research,105000,Either,BSc Biotechnology
+S143,After Intermediate,HEC,73,Arts,60000,Andhra Pradesh,BA Journalism
+S144,After Intermediate,MPC,98,Data Science,250000,Telangana,BTech Data Science
+S145,After Intermediate,CEC,82,Accounting,85000,Either,BCom
+S146,After Intermediate,BiPC,79,Healthcare,92000,Andhra Pradesh,BPharmacy
+S147,After Intermediate,MPC,90,Technology,145000,Telangana,BTech Information Technology
+S148,After Intermediate,HEC,84,Teaching,70000,Either,BA English
+S149,After Intermediate,MEC,88,Finance,115000,Andhra Pradesh,CA Foundation
+S150,After Intermediate,BiPC,81,Healthcare,100000,Telangana,BSc Nursing

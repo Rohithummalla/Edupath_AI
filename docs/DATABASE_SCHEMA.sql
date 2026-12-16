@@ -1,0 +1,5 @@
+-- PostgreSQL schema proposal
+CREATE TABLE users (id SERIAL PRIMARY KEY, full_name VARCHAR(120) NOT NULL, email VARCHAR(255) UNIQUE NOT NULL, password_hash TEXT NOT NULL, role VARCHAR(20) DEFAULT 'student', created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE student_profiles (id SERIAL PRIMARY KEY, user_id INTEGER UNIQUE REFERENCES users(id) ON DELETE CASCADE, education_level VARCHAR(40) NOT NULL, stream VARCHAR(30), marks NUMERIC(5,2) CHECK(marks BETWEEN 0 AND 100), interests TEXT[], budget NUMERIC(12,2), preferred_state VARCHAR(40), language VARCHAR(10) DEFAULT 'en');
+CREATE TABLE courses (id SERIAL PRIMARY KEY, course_code VARCHAR(20) UNIQUE, course_name VARCHAR(150) NOT NULL, education_level VARCHAR(40), stream VARCHAR(30), duration VARCHAR(40), estimated_fee NUMERIC(12,2), eligibility TEXT, source_url TEXT, last_verified_at DATE);
+CREATE TABLE recommendation_history (id SERIAL PRIMARY KEY, student_profile_id INTEGER REFERENCES student_profiles(id), course_id INTEGER REFERENCES courses(id), match_score NUMERIC(5,2), explanation TEXT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
